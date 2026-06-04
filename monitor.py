@@ -7,20 +7,20 @@ from datetime import datetime
 # ─────────────────────────────────────────
 # CONFIGURACIÓN — edita esto
 # ─────────────────────────────────────────
-TELEGRAM_TOKEN = "TU_TOKEN_AQUI"
-TELEGRAM_CHAT_ID = "TU_CHAT_ID_AQUI"
+TELEGRAM_TOKEN = "8941041976:AAHCMUPZlg_yvECBPomDrZ7eVtCG-r39R9E"
+TELEGRAM_CHAT_ID = "8354798288"
 CHECK_INTERVAL = 300  # segundos entre cada revisión (300 = 5 minutos)
 
 # Lista de conciertos a monitorear
 # Agrega tantos como quieras
 CONCIERTOS = [
     {
-        "nombre": "Bad Bunny - CDMX",
-        "url": "https://www.ticketmaster.com.mx/event/XXXXXXXX",  # URL del evento
+        "nombre": "STRAY 25",
+        "url": "https://www.ticketmaster.com.mx/straycity-mexico-city-ciudad-de-mexico-25-09-2026/event/1400649DA6177249",  # URL del evento
     },
     {
-        "nombre": "Peso Pluma - Monterrey",
-        "url": "https://www.ticketmaster.com.mx/event/YYYYYYYY",
+        "nombre": "STRAY 26",
+        "url": "https://www.ticketmaster.com.mx/straycity-mexico-city-ciudad-de-mexico-26-09-2026/event/1400649DA6FD73ED",
     },
 ]
 
